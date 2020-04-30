@@ -11,7 +11,7 @@ This manual is for the installation, configuration and the use of the payment mo
 
 ## Installation
 1.	Download the extension zip file: evopayments.ocmod.zip **N.B. ensure the name of the zip file is correct.**
-2.	Log into the OpenCart’s back office, Navigate to Extensions > Installer . Then click on the Upload button to choose the zip file, when finished the BOIPA plugin will appear under Install History, see the screenshot:
+2.	Log into the OpenCart’s back office, Navigate to Extensions > Installer . Then click on the Upload button to choose the zip file, when finished the Evo Payments plugin will appear under Install History, see the screenshot:
 ![image](https://user-images.githubusercontent.com/20408449/72735363-97b9f800-3b93-11ea-92db-82a980a84c75.png)
 
 ## Configuration
